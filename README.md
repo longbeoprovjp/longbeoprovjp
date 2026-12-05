@@ -10,13 +10,14 @@ from the code to the hardware.
 
 ### Tools
 
-[![Skills](https://skillicons.dev/icons?i=py,rust,ts,js,react,fastapi,sqlite,java,cpp,bash,docker,linux,debian,git&perline=7)](https://skillicons.dev)
+<p><img height="36" src="https://skillicons.dev/icons?i=py,rust,ts,js,react,fastapi,sqlite,java,cpp,bash,docker,linux,debian,git&perline=14" alt="Python, Rust, TypeScript, JavaScript, React, FastAPI, SQLite, Java, C++, Bash, Docker, Linux, Debian, Git"></p>
 
 ### Stats
 
+<p><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=longbeoprovjp&theme=github_dark" alt="Contributions over time"></p>
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=longbeoprovjp&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub stats">
-  <img height="165" src="https://streak-stats.demolab.com?user=longbeoprovjp&hide_border=true&theme=github-dark-blue" alt="GitHub streak">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=longbeoprovjp&theme=github_dark" alt="GitHub stats">
+  <img height="160" src="https://streak-stats.demolab.com?user=longbeoprovjp&hide_border=true&theme=github-dark-blue" alt="GitHub streak">
 </p>
 
 <p align="center"><img src="spear.svg" alt="A spear moving back and forth" width="100%"></p>
