@@ -5,8 +5,8 @@
 
 With GITHUB_TOKEN set (the GitHub Action) it reads the contribution calendar from the GraphQL API; without one
 (a local preview) it reads the public calendar page. Writes spear-grid.svg and spear-grid-dark.svg.
-The spear goes left to right on the first row, right to left on the next, and so on; each square with
-contributions pops as the spear's tip passes it. Standard library only.
+The spear goes down the rows and back up, left to right, then right to left, and so on; each square with
+contributions pops each time the spear's tip passes it. Standard library only.
 """
 
 import json
@@ -74,40 +74,54 @@ def render(weeks, total, theme):
     width = PAD * 2 + cols * PITCH - GAP
     grid_h = 7 * PITCH - GAP
     height = PAD * 2 + grid_h + CAPTION
-    cycle = 7 * ROW_S + PAUSE_S
+    # down the rows and back up (0..6, then 5..1), alternating direction each pass, so it never jumps far
+    passes = list(range(7)) + list(range(5, 0, -1))
+    cycle = len(passes) * ROW_S + PAUSE_S
     tip, tail = TIP * SCALE, -TAIL * SCALE
-    frames, rows = [], []
-    for r in range(7):
+    frames, sweeps = [], {}
+    for k, r in enumerate(passes):
         y = PAD + r * PITCH + CELL / 2
-        right = r % 2 == 0
-        # start and end with the whole spear outside the picture, so the jump to the next row isn't seen
+        right = k % 2 == 0
+        # start and end with the whole spear outside the picture, so the move to the next row isn't seen
         x0, x1 = (-tip - 4, width + tail + 4) if right else (width + tip + 4, -tail - 4)
-        t0, t1 = r * ROW_S, (r + 1) * ROW_S
+        t0, t1 = k * ROW_S, (k + 1) * ROW_S
         sx = SCALE if right else -SCALE
         frames.append((t0, x0, y, sx))
         frames.append((t1 - 0.001, x1, y, sx))
-        rows.append((x0, x1, t0, t1, right))
+        sweeps.setdefault(r, []).append((x0, x1, t0, t1, right))
     frames.append((cycle, frames[0][1], frames[0][2], frames[0][3]))
     kf = "\n".join(f"  {t / cycle * 100:.3f}% {{ transform: translate({x:.1f}px, {y:.1f}px) scale({sx}, {SCALE}); }}"
                    for t, x, y, sx in frames)
 
-    cells = []
+    cells, pulses = [], {}
     for c, week in enumerate(weeks):
         for d, level, count in week:
             x, y = PAD + c * PITCH, PAD + d * PITCH
             style = ""
             if level:
-                x0, x1, t0, t1, right = rows[d]
                 cx = x + CELL / 2
-                # when the spear's tip reaches this square
-                tip0 = x0 + (tip if right else -tip)
-                tip1 = x1 + (tip if right else -tip)
-                t = t0 + (cx - tip0) / (tip1 - tip0) * (t1 - t0)
-                style = f' class="hit" style="animation-delay:{t:.2f}s"'
+                times = []
+                for x0, x1, t0, t1, right in sweeps[d]:   # when the spear's tip reaches this square, on each pass
+                    tip0, tip1 = x0 + (tip if right else -tip), x1 + (tip if right else -tip)
+                    times.append(t0 + (cx - tip0) / (tip1 - tip0) * (t1 - t0))
+                times.sort()
+                # one animation per square, starting at its first pass, with a pop at each later pass
+                key = tuple(round((t - times[0]) / cycle * 100, 1) for t in times)
+                name = pulses.setdefault(key, f"hit{len(pulses)}")
+                style = f' class="hit" style="animation-name:{name};animation-delay:{times[0]:.2f}s"'
             title = f"<title>{count} contributions</title>" if count is not None else ""
             cells.append(f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" '
                          f'fill="{theme["cells"][level]}"{style}>{title}</rect>' if title else
                          f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" fill="{theme["cells"][level]}"{style}/>')
+
+    def pop_keyframes(name, starts):
+        stops = {0.0: 1, 100.0: 1}
+        for p in starts:
+            stops.setdefault(p, 1)
+            stops[min(p + 1.2, 99.0)] = 1.45
+            stops.setdefault(min(p + 3, 99.5), 1)
+        return f"@keyframes {name} {{ " + " ".join(f"{p:.1f}% {{ transform: scale({v}); }}" for p, v in sorted(stops.items())) + " }"
+    pop_css = "\n".join(pop_keyframes(n, k) for k, n in pulses.items())
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{total} contributions in the last year, with a spear sweeping along each row">
 <title>{total} contributions in the last year</title>
@@ -121,8 +135,8 @@ def render(weeks, total, theme):
 @keyframes sweep {{
 {kf}
 }}
-.hit {{ transform-box: fill-box; transform-origin: center; animation: hit {cycle:.1f}s linear infinite; }}
-@keyframes hit {{ 0% {{ transform: scale(1); }} 1.2% {{ transform: scale(1.45); }} 3% {{ transform: scale(1); }} 100% {{ transform: scale(1); }} }}
+.hit {{ transform-box: fill-box; transform-origin: center; animation-duration: {cycle:.1f}s; animation-timing-function: linear; animation-iteration-count: infinite; }}
+{pop_css}
 @media (prefers-reduced-motion: reduce) {{ .spear, .hit {{ animation: none; }} .spear {{ transform: translate({width / 2:.0f}px, {PAD + 3 * PITCH + CELL / 2:.1f}px) scale({SCALE}); }} }}
 </style>
 {chr(10).join(cells)}
