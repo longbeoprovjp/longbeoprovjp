@@ -20,4 +20,7 @@ from the code to the hardware.
   <img height="160" src="https://streak-stats.demolab.com?user=longbeoprovjp&hide_border=true&theme=github-dark-blue" alt="GitHub streak">
 </p>
 
-<p align="center"><img src="spear.svg" alt="A spear moving back and forth" width="100%"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/longbeoprovjp/longbeoprovjp/output/spear-grid-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/longbeoprovjp/longbeoprovjp/output/spear-grid.svg" alt="My contribution grid with a spear sweeping along each row">
+</picture>
