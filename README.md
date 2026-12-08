@@ -5,6 +5,7 @@ from the code to the hardware.
 
 - 🗡️ **[Spear](https://github.com/longbeoprovjp/Spear)**: a self-hosted, Discord-style chat and voice platform for my friends (Rust, TypeScript, Matrix, LiveKit)
 - 🖼️ **[ScrapeArc](https://github.com/longbeoprovjp/ScrapeArc)**: a self-hosted photo and video archive with a built-in scraper (Python, FastAPI, SQLite)
+- 📅 **[Datekeeper](https://github.com/longbeoprovjp/Datekeeper)**: a self-hosted family calendar that also tracks food expiry, with phone barcode and date scanning (Python, FastAPI, SQLite)
 - 🖥️ **Home lab**: a few small Dell machines with monitoring, phone alerts and backups that get a restore test every week
 - 🌐 Portfolio: **[longbeoprovjp.github.io](https://longbeoprovjp.github.io)** · [LinkedIn](https://www.linkedin.com/in/long-duong-71b856270/)
 
