@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="751" height="129" viewBox="0 0 751 129" role="img" aria-label="534 contributions in the last year, with a spear sweeping along each row">
+<title>534 contributions in the last year</title>
+<defs>
+  <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#d4d6da"/><stop offset=".55" stop-color="#9ea2a8"/><stop offset="1" stop-color="#6c7077"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8e94"/><stop offset="1" stop-color="#3b3e43"/></linearGradient>
+  <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".35" stop-color="#141414"/><stop offset="1" stop-color="#050505"/></linearGradient>
+</defs>
+<style>
+.spear { animation: sweep 30.4s linear infinite; }
+@keyframes sweep {
+  0.000% { transform: translate(-69.5px, 11.5px) scale(0.42, 0.42); }
+  7.891% { transform: translate(811.3px, 11.5px) scale(0.42, 0.42); }
+  7.895% { transform: translate(820.5px, 25.5px) scale(-0.42, 0.42); }
+  15.786% { transform: translate(-60.3px, 25.5px) scale(-0.42, 0.42); }
+  15.789% { transform: translate(-69.5px, 39.5px) scale(0.42, 0.42); }
+  23.681% { transform: translate(811.3px, 39.5px) scale(0.42, 0.42); }
+  23.684% { transform: translate(820.5px, 53.5px) scale(-0.42, 0.42); }
+  31.576% { transform: translate(-60.3px, 53.5px) scale(-0.42, 0.42); }
+  31.579% { transform: translate(-69.5px, 67.5px) scale(0.42, 0.42); }
+  39.470% { transform: translate(811.3px, 67.5px) scale(0.42, 0.42); }
+  39.474% { transform: translate(820.5px, 81.5px) scale(-0.42, 0.42); }
+  47.365% { transform: translate(-60.3px, 81.5px) scale(-0.42, 0.42); }
+  47.368% { transform: translate(-69.5px, 95.5px) scale(0.42, 0.42); }
+  55.260% { transform: translate(811.3px, 95.5px) scale(0.42, 0.42); }
+  55.263% { transform: translate(820.5px, 81.5px) scale(-0.42, 0.42); }
+  63.155% { transform: translate(-60.3px, 81.5px) scale(-0.42, 0.42); }
+  63.158% { transform: translate(-69.5px, 67.5px) scale(0.42, 0.42); }
+  71.049% { transform: translate(811.3px, 67.5px) scale(0.42, 0.42); }
+  71.053% { transform: translate(820.5px, 53.5px) scale(-0.42, 0.42); }
+  78.944% { transform: translate(-60.3px, 53.5px) scale(-0.42, 0.42); }
+  78.947% { transform: translate(-69.5px, 39.5px) scale(0.42, 0.42); }
+  86.839% { transform: translate(811.3px, 39.5px) scale(0.42, 0.42); }
+  86.842% { transform: translate(820.5px, 25.5px) scale(-0.42, 0.42); }
+  94.734% { transform: translate(-60.3px, 25.5px) scale(-0.42, 0.42); }
+  100.000% { transform: translate(-69.5px, 11.5px) scale(0.42, 0.42); }
+}
+.hit { transform-box: fill-box; transform-origin: center; animation-duration: 30.4s; animation-timing-function: linear; animation-iteration-count: infinite; }
+@keyframes hit0 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 15.8% { transform: scale(1); } 17.0% { transform: scale(1.45); } 18.8% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@keyframes hit1 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 31.6% { transform: scale(1); } 32.8% { transform: scale(1.45); } 34.6% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@keyframes hit2 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@keyframes hit3 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 78.9% { transform: scale(1); } 80.1% { transform: scale(1.45); } 81.9% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@keyframes hit4 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 63.2% { transform: scale(1); } 64.4% { transform: scale(1.45); } 66.2% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@keyframes hit5 { 0.0% { transform: scale(1); } 1.2% { transform: scale(1.45); } 3.0% { transform: scale(1); } 47.4% { transform: scale(1); } 48.6% { transform: scale(1.45); } 50.4% { transform: scale(1); } 100.0% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .spear, .hit { animation: none; } .spear { transform: translate(376px, 53.5px) scale(0.42); } }
+</style>
+<rect x="6" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="6" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="20" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="34" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="48" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="62" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="76" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:13.84s"><title>10 contributions</title></rect>
+<rect x="76" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="90" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="62" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit1;animation-delay:9.91s"><title>2 contributions</title></rect>
+<rect x="104" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="104" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="118" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="132" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="132" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="132" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="132" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="132" y="62" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit1;animation-delay:9.99s"><title>1 contributions</title></rect>
+<rect x="132" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:13.68s"><title>1 contributions</title></rect>
+<rect x="132" y="90" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:14.79s"><title>1 contributions</title></rect>
+<rect x="146" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="146" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="160" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="174" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="188" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="188" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="188" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="188" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="188" y="62" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit1;animation-delay:10.14s"><title>1 contributions</title></rect>
+<rect x="188" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:13.53s"><title>3 contributions</title></rect>
+<rect x="188" y="90" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:14.94s"><title>1 contributions</title></rect>
+<rect x="202" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="202" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="216" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="230" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="230" y="20" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit3;animation-delay:3.82s"><title>4 contributions</title></rect>
+<rect x="230" y="34" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit4;animation-delay:5.45s"><title>3 contributions</title></rect>
+<rect x="230" y="48" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit5;animation-delay:8.62s"><title>2 contributions</title></rect>
+<rect x="230" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="230" y="76" width="11" height="11" rx="2" fill="#30a14e" class="hit" style="animation-name:hit0;animation-delay:13.42s"><title>26 contributions</title></rect>
+<rect x="230" y="90" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:15.05s"><title>11 contributions</title></rect>
+<rect x="244" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="244" y="20" width="11" height="11" rx="2" fill="#216e39" class="hit" style="animation-name:hit3;animation-delay:3.78s"><title>42 contributions</title></rect>
+<rect x="244" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="244" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="244" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="244" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="244" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="258" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="272" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="20" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit3;animation-delay:3.66s"><title>4 contributions</title></rect>
+<rect x="286" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="286" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="300" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="314" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="328" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="342" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="356" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="370" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="384" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="398" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="412" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="426" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="440" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="454" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="468" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="482" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="496" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="510" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="524" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="538" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="552" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="566" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="580" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="594" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="608" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="622" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="636" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="76" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="650" y="90" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="664" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:12.23s"><title>10 contributions</title></rect>
+<rect x="664" y="90" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:16.24s"><title>1 contributions</title></rect>
+<rect x="678" y="6" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="678" y="20" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="678" y="34" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="678" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="678" y="62" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit1;animation-delay:11.47s"><title>1 contributions</title></rect>
+<rect x="678" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:12.19s"><title>12 contributions</title></rect>
+<rect x="678" y="90" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit2;animation-delay:16.27s"><title>13 contributions</title></rect>
+<rect x="692" y="6" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:1.91s"><title>9 contributions</title></rect>
+<rect x="692" y="20" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit3;animation-delay:2.56s"><title>16 contributions</title></rect>
+<rect x="692" y="34" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit4;animation-delay:6.71s"><title>1 contributions</title></rect>
+<rect x="692" y="48" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit5;animation-delay:7.36s"><title>22 contributions</title></rect>
+<rect x="692" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="692" y="76" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit0;animation-delay:12.16s"><title>18 contributions</title></rect>
+<rect x="692" y="90" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit2;animation-delay:16.31s"><title>8 contributions</title></rect>
+<rect x="706" y="6" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit2;animation-delay:1.95s"><title>14 contributions</title></rect>
+<rect x="706" y="20" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit3;animation-delay:2.52s"><title>1 contributions</title></rect>
+<rect x="706" y="34" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit4;animation-delay:6.75s"><title>1 contributions</title></rect>
+<rect x="706" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="706" y="62" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit1;animation-delay:11.55s"><title>11 contributions</title></rect>
+<rect x="706" y="76" width="11" height="11" rx="2" fill="#30a14e" class="hit" style="animation-name:hit0;animation-delay:12.12s"><title>36 contributions</title></rect>
+<rect x="706" y="90" width="11" height="11" rx="2" fill="#30a14e" class="hit" style="animation-name:hit2;animation-delay:16.35s"><title>28 contributions</title></rect>
+<rect x="720" y="6" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit2;animation-delay:1.99s"><title>17 contributions</title></rect>
+<rect x="720" y="20" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit3;animation-delay:2.48s"><title>21 contributions</title></rect>
+<rect x="720" y="34" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit4;animation-delay:6.79s"><title>12 contributions</title></rect>
+<rect x="720" y="48" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit5;animation-delay:7.28s"><title>6 contributions</title></rect>
+<rect x="720" y="62" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="720" y="76" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit0;animation-delay:12.08s"><title>24 contributions</title></rect>
+<rect x="720" y="90" width="11" height="11" rx="2" fill="#216e39" class="hit" style="animation-name:hit2;animation-delay:16.39s"><title>48 contributions</title></rect>
+<rect x="734" y="6" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit2;animation-delay:2.03s"><title>19 contributions</title></rect>
+<rect x="734" y="20" width="11" height="11" rx="2" fill="#40c463" class="hit" style="animation-name:hit3;animation-delay:2.44s"><title>23 contributions</title></rect>
+<rect x="734" y="34" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit4;animation-delay:6.83s"><title>1 contributions</title></rect>
+<rect x="734" y="48" width="11" height="11" rx="2" fill="#ebedf0"><title>0 contributions</title></rect>
+<rect x="734" y="62" width="11" height="11" rx="2" fill="#216e39" class="hit" style="animation-name:hit1;animation-delay:11.63s"><title>40 contributions</title></rect>
+<rect x="734" y="76" width="11" height="11" rx="2" fill="#9be9a8" class="hit" style="animation-name:hit0;animation-delay:12.04s"><title>9 contributions</title></rect>
+<g class="spear"><g id="art">
+  <rect x="-128" y="-4" width="192" height="8" rx="4" fill="url(#shaft)" stroke="#8c959f" stroke-width=".8"/>
+  <rect x="-134" y="-5" width="10" height="10" rx="3" fill="url(#metal)"/>
+  <path d="M58 -5.5 H80 L84 -3.5 V3.5 L80 5.5 H58 Z" fill="url(#metal)"/>
+  <path d="M64 -5.5 V5.5 M70 -5.5 V5.5" stroke="#2b2d31" stroke-width="1.2"/>
+  <path d="M82 0 C96 -15 124 -14 156 0 C124 14 96 15 82 0 Z" fill="url(#blade)" stroke="#5e6268" stroke-width=".8"/>
+  <path d="M86 0 H152" stroke="#ffffff" stroke-opacity=".75" stroke-width="1"/>
+</g></g>
+<text x="6" y="123" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">534 contributions in the last year</text>
+</svg>
