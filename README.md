@@ -7,7 +7,7 @@ from the code to the hardware.
 - 🖼️ **[ScrapeArc](https://github.com/longbeoprovjp/ScrapeArc)**: a self-hosted photo and video archive with a built-in scraper (Python, FastAPI, SQLite)
 - 📅 **[Datekeeper](https://github.com/longbeoprovjp/Datekeeper)**: a self-hosted calendar with a food tracker that reads barcodes and expiry dates from the phone camera (Python, FastAPI, SQLite)
 - 📊 **[Agent Dashboard](https://github.com/longbeoprovjp/agent-dashboard)**: monitoring and control for a home lab, with daily checks, phone alerts, backups and security on one page, and a one-command install (Python, Rust)
-- 🖥️ **Home lab**: Dell servers plus an on-demand Supermicro GPU workstation for local AI models, with monitoring, phone alerts, weekly security scans, one-command deploys and backups that get a restore test every week
+- 🖥️ **Home lab**: small Dell PCs plus two on-demand server PCs for local AI models, with monitoring, phone alerts, weekly security scans, one-command deploys and backups that get a restore test every week
 - 🤝 **Open source**: merged pull requests to [vnlogos](https://github.com/RinNguyens/vnlogos/pulls?q=is%3Apr+author%3Alongbeoprovjp+is%3Amerged) (TypeScript) and [sleepytoken](https://github.com/erkamyaman/sleepytoken/pull/554) (Rust)
 - 🌐 Portfolio: **[longbeoprovjp.github.io](https://longbeoprovjp.github.io)** · [LinkedIn](https://www.linkedin.com/in/long-duong-71b856270/)
 
